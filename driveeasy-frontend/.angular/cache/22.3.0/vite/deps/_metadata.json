@@ -1,0 +1,70 @@
+{
+  "hash": "fcde579f",
+  "configHash": "f7d2bb34",
+  "lockfileHash": "eaab0d6e",
+  "browserHash": "6ee7b25f",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "3d4083ca",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "ce5a49d2",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "97060e60",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "41a1cff9",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "c9683946",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "0a37dcbc",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "_xhr-chunk-rnKQreWL": {
+      "file": "_xhr-chunk-rnKQreWL.js",
+      "isDynamicEntry": false
+    },
+    "common-CCNQjT8v": {
+      "file": "common-CCNQjT8v.js",
+      "isDynamicEntry": false
+    },
+    "core-Bm6qpsnC": {
+      "file": "core-Bm6qpsnC.js",
+      "isDynamicEntry": false
+    },
+    "from-CyIbMjd_": {
+      "file": "from-CyIbMjd_.js",
+      "isDynamicEntry": false
+    },
+    "http-XvUIOQPC": {
+      "file": "http-XvUIOQPC.js",
+      "isDynamicEntry": false
+    },
+    "objectSpread2-7HcptuV8": {
+      "file": "objectSpread2-7HcptuV8.js",
+      "isDynamicEntry": false
+    }
+  }
+}
